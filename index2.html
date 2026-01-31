@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SMM & Video — Tolik</title>
+<style>
+:root {
+  --bg:#070707;
+  --accent:#ff2e2e;
+  --text:#ffffff;
+  --muted:#9b9b9b;
+  --quote:#ff5c5c;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; font-family:Inter,Arial,sans-serif; }
+html { scroll-behavior:smooth; }
+body {
+  background: radial-gradient(circle at top, #111 0%, #070707 45%);
+  color:var(--text);
+  overflow-x:hidden;
+  line-height:1.8;
+  padding-top:3px;
+}
+
+.container { width:90%; max-width:900px; margin:auto; }
+section { padding:100px 0; border-bottom:1px solid rgba(255,255,255,.05); transform:translateY(50px); opacity:0; transition:1s cubic-bezier(.19,1,.22,1); }
+
+/* ACTIVE PAGE ANIMATION */
+section.active { transform:translateY(0); opacity:1; }
+
+/* HEADINGS */
+h1,h2 { margin-bottom:25px; }
+h1 { font-size:48px; line-height:1.2; }
+h2 { font-size:36px; color:var(--accent); }
+
+/* TEXT */
+p { margin-bottom:20px; font-size:18px; color:var(--muted); }
+strong { color:var(--accent); font-weight:600; }
+.quote { color:var(--quote); font-size:20px; font-style:italic; margin:25px 0; }
+
+/* BUTTON */
+.btn {
+  display:inline-block;
+  margin-top:30px;
+  padding:16px 40px;
+  background:var(--accent);
+  color:#fff;
+  text-decoration:none;
+  border-radius:10px;
+  font-size:17px;
+  transition:.4s;
+}
+.btn:hover { transform:translateY(-3px); box-shadow:0 20px 60px rgba(255,46,46,.4); }
+
+/* STICKY CTA */
+.sticky-cta {
+  position: fixed;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%) translateY(120%);
+  width: calc(100% - 32px);
+  max-width: 420px;
+  background: rgba(20,20,20,.75);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  padding: 14px;
+  z-index: 9998;
+  transition: .6s cubic-bezier(.19,1,.22,1);
+}
+.sticky-cta a {
+  display: block;
+  width: 100%;
+  text-align: center;
+  padding: 14px 0;
+  background: linear-gradient(135deg, #ff2e2e, #ff5c5c);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 500;
+}
+.sticky-cta.show { transform: translateX(-50%) translateY(0); }
+@media (min-width: 769px) { .sticky-cta { display: none; } }
+
+/* MOBILE ADAPT */
+@media(max-width:768px){
+  h1 { font-size:32px; }
+  h2 { font-size:28px; }
+  p { font-size:16px; }
+  .quote { font-size:18px; }
+  section { padding:70px 20px; }
+}
+</style>
+</head>
+<body>
+
+<!-- INTRO -->
+<section class="hero intro">
+<div class="container">
+<h1>Добро пожаловать в мир эффективного видео-контента</h1>
+<p>Эта история о том, как текст и видео могут работать вместе, даже без картинок и сложной графики, чтобы бизнес рос и привлекал внимание.</p>
+<p class="quote">«Контент, который понимают, — контент, который работает»</p>
+<a href="#contact" class="btn">Связаться со мной</a>
+</div>
+</section>
+
+<!-- SECTION 1 -->
+<section>
+<div class="container">
+<h2>Каждое видео имеет цель</h2>
+<p>Контент без цели — это потеря времени. Каждое видео должно решать конкретную задачу: продвигать продукт, рассказывать историю бренда или формировать доверие.</p>
+<p class="quote">«Эффектные кадры сами по себе не решают бизнес-задачи»</p>
+<p>Я создаю ролики, которые удерживают внимание и дают результат. Важно думать о смысле, а не только о визуале.</p>
+</div>
+</section>
+
+<!-- SECTION 2 -->
+<section>
+<div class="container">
+<h2>Как я работаю</h2>
+<p>Мой подход строится на трёх китах: <strong>внимание, подача, доверие</strong>. Эти элементы помогают создавать видео, которое смотрят до конца.</p>
+<p>Даже без подробного ТЗ можно получить качественный результат, если есть чёткая идея и структура.</p>
+<p class="quote">«Хорошее видео начинается с понимания, чего вы хотите достичь»</p>
+</div>
+</section>
+
+<!-- SECTION 3 -->
+<section>
+<div class="container">
+<h2>Что вы получите</h2>
+<p>Структурированный контент, адаптированный под Instagram и TikTok.</p>
+<p>Визуал, который не теряется в ленте.</p>
+<p>Материалы, которые можно использовать системно и планомерно.</p>
+</div>
+</section>
+
+<!-- SECTION 4 -->
+<section>
+<div class="container">
+<h2>Для кого это подходит</h2>
+<p>Если вы цените смысл, подачу и результат — мы сработаемся.</p>
+<p>Если вы ищете дешевый монтаж «просто чтобы было» — скорее всего, нам не по пути.</p>
+<p>Этот подход особенно эффективен для сервисов, салонов, личных брендов и локального бизнеса.</p>
+</div>
+</section>
+
+<!-- FINAL -->
+<section>
+<div class="container">
+<h2>Заключение</h2>
+<p>Видео не обязано быть сложным. Оно должно быть понятным, структурированным и полезным.</p>
+<p class="quote">«Простота и ясность — вот что делает контент эффективным»</p>
+<p>Именно такой подход помогает бизнесу быть заметным и успешным.</p>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<div class="container">
+<h2>Контакты</h2>
+<div class="contacts">
+<a href="tel:+77766390761">+7 776 639 07 61</a>
+<a href="https://t.me/erkemmbekov" target="_blank">Telegram</a>
+<a href="https://instagram.com/tolik.aep" target="_blank">Instagram</a>
+</div>
+<a href="https://t.me/erkemmbekov" class="btn">Написать в Telegram</a>
+</div>
+</section>
+
+<footer style="text-align:center; padding:40px; color:#666;">
+© 2026 Tolik — SMM & Video
+</footer>
+
+<!-- STICKY CTA -->
+<div class="sticky-cta">
+  <a href="https://t.me/erkemmbekov" target="_blank">Написать в Telegram</a>
+</div>
+
+<script>
+// PAGE REVEAL ANIMATION
+const sections = document.querySelectorAll('section');
+window.addEventListener('scroll', () => {
+  const triggerBottom = window.innerHeight * 0.85;
+  sections.forEach(section => {
+    const top = section.getBoundingClientRect().top;
+    if(top < triggerBottom) section.classList.add('active');
+  });
+});
+
+// STICKY CTA
+const stickyCTA = document.querySelector('.sticky-cta');
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 300) stickyCTA.classList.add('show');
+  else stickyCTA.classList.remove('show');
+});
+</script>
+
+</body>
+</html>
